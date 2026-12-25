@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python తెలుగులో | Zero-to-Practice Interactive Classroom</title>
+<meta name="description" content="Python ని సులభమైన తెలుగులో నేర్చుకోండి: చదవండి, browser లోనే కోడ్ run చేయండి, ముందుకు సాగండి.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='85'%3E🐍%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Ramabhadra&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#081225;--panel:#101e36;--panel2:#142744;--text:#eef5ff;--muted:#a8bad2;--cyan:#35e0df;--purple:#9c78ff;--yellow:#ffd66b;--green:#66e3a3;--line:#29415f}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#1c2854 0,transparent 32%),linear-gradient(135deg,#071123,#0b1730 55%,#111431);color:var(--text);font:15px/1.55 Inter,system-ui,Segoe UI,sans-serif}
+header{padding:26px clamp(18px,4vw,56px) 22px;border-bottom:1px solid var(--line);background:#081225d9;position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand{display:flex;gap:13px;align-items:center}.logo{font-size:34px;background:#172b49;border:1px solid #34557a;border-radius:14px;padding:8px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.brand h1{font-size:clamp(20px,3vw,29px);margin:1px 0}.brand p{margin:0;color:var(--muted);font-size:12px}.pill{border:1px solid #34557a;border-radius:99px;padding:8px 13px;color:var(--cyan);font-size:12px}
+.progress-wrap{margin-top:18px;display:flex;align-items:center;gap:12px}.track{height:7px;background:#223652;border-radius:20px;flex:1;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--purple));transition:.25s}.progress-label{font-size:12px;color:var(--muted);white-space:nowrap}
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:24px;max-width:1500px;margin:auto;padding:24px clamp(14px,3vw,42px)}
+aside{align-self:start;position:sticky;top:145px;max-height:calc(100vh - 165px);overflow:auto;background:#0e1c33;border:1px solid var(--line);border-radius:18px;padding:16px}
+.search{width:100%;background:#09162a;border:1px solid var(--line);padding:11px 12px;border-radius:10px;color:var(--text);outline:none;margin-bottom:14px}
+.group{margin:14px 0}.group h3{font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--cyan);margin:0 0 7px;padding:0 7px}
+.lesson-link{display:flex;align-items:center;gap:9px;width:100%;border:0;background:transparent;color:#b9c8dc;text-align:left;padding:8px 9px;border-radius:9px;cursor:pointer;font-size:13px}
+.lesson-link:hover{background:#1a2e4d;color:white}.lesson-link.active{background:linear-gradient(90deg,#233e63,#282653);color:white;border:1px solid #45618b}.num{font-size:10px;color:#7f9bbd;min-width:22px}
+main{min-width:0}.hero{padding:22px 24px;border-radius:20px;background:linear-gradient(120deg,#163b58,#30245e);border:1px solid #45608b;margin-bottom:18px;position:relative;overflow:hidden}.hero:after{content:"PY";position:absolute;right:28px;top:-30px;font-size:150px;font-weight:900;color:#ffffff0b}.hero h2{font-size:clamp(24px,3vw,36px);margin:4px 0}.hero p{max-width:720px;color:#d4e4f7;margin:6px 0}.tag{display:inline-block;color:#07172a;background:var(--cyan);font-size:10px;font-weight:900;letter-spacing:1px;border-radius:20px;padding:4px 9px;text-transform:uppercase}
+.card{background:linear-gradient(145deg,#11213a,#0d1a30);border:1px solid var(--line);border-radius:17px;padding:21px;margin:15px 0;box-shadow:0 10px 30px #0002}.card h3{margin:0 0 9px;font-size:17px}.explain{font-size:15px;color:#d9e5f5}.note{border-left:3px solid var(--yellow);padding:9px 13px;background:#2b2a24;border-radius:0 9px 9px 0;color:#f5e7bb;margin-top:12px;font-size:13px}
+.code-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.code-head span{font-size:12px;color:var(--muted)}pre{margin:0;white-space:pre-wrap;overflow:auto;background:#050d19;border:1px solid #243b59;border-radius:12px;padding:17px;color:#bce7d4;font:13px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace}
+#code{display:block;outline:none;min-height:40px;cursor:text;tab-size:4}pre:focus-within{border-color:var(--cyan,#6fd3ff)}.comment{color:#c4b5fd;font-style:italic}.lesson-header{color:#ffd66b;font-weight:800;background:#292719;border-radius:4px}.code-legend{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 12px;font-size:11px;color:var(--muted)}.code-legend span{display:inline-flex;align-items:center;gap:5px}.swatch{width:8px;height:8px;border-radius:50%;display:inline-block}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}button{cursor:pointer;border:0;border-radius:10px;padding:10px 15px;font-weight:750}.primary{background:linear-gradient(100deg,var(--cyan),#76f0c4);color:#06202a}.secondary{background:#203653;color:#e7f2ff;border:1px solid #3a5678}.run{background:linear-gradient(100deg,#a78bfa,#6d8cff);color:#10102a}
+.output{background:#06101e;border:1px dashed #36516f;border-radius:11px;padding:13px;margin-top:12px;min-height:55px;color:#b5f5d1;font:13px/1.6 ui-monospace,monospace;white-space:pre-wrap}.output-label{font-size:10px;letter-spacing:1.3px;color:var(--cyan);font-weight:800;margin:13px 0 5px;text-transform:uppercase}
+.runner-status{font-size:12px;color:var(--muted);margin-left:auto}.navrow{display:flex;justify-content:space-between;gap:10px;margin:20px 0 40px}.navrow button{min-width:125px}.small{font-size:12px;color:var(--muted)}
+
+/* Theme presets */
+body[data-theme="midnight"]{--bg:#081225;--panel:#101e36;--panel2:#142744;--text:#eef5ff;--muted:#a8bad2;--cyan:#35e0df;--purple:#9c78ff;--yellow:#ffd66b;--green:#66e3a3;--line:#29415f}
+body[data-theme="ocean"]{--bg:#061b25;--panel:#0b2b38;--panel2:#104052;--text:#e9fbff;--muted:#a8cbd4;--cyan:#58e6d5;--purple:#65a9ff;--yellow:#ffe08a;--green:#80e7ae;--line:#235267}
+body[data-theme="violet"]{--bg:#17102b;--panel:#24183e;--panel2:#30204f;--text:#f7f0ff;--muted:#c6b6dc;--cyan:#72e6e0;--purple:#c19aff;--yellow:#ffe08a;--green:#8ee7b5;--line:#4b376c}
+body[data-theme="light"]{--bg:#eef4fb;--panel:#ffffff;--panel2:#e5eef8;--text:#17263b;--muted:#5d6f86;--cyan:#087f91;--purple:#6941c6;--yellow:#946000;--green:#087b4b;--line:#c7d4e3;background:linear-gradient(135deg,#eef4fb,#dfeaf7 55%,#f5f1ff);color:var(--text)}
+body[data-theme="light"] header{background:#ffffffed}
+body[data-theme="light"] aside,body[data-theme="light"] .card{background:#ffffff;border-color:var(--line)}
+body[data-theme="light"] .hero{background:linear-gradient(120deg,#d7f3f2,#e8ddff);border-color:#c4cce8}
+body[data-theme="light"] .hero p,body[data-theme="light"] .explain{color:#30445d}
+body[data-theme="light"] .search{background:#f7faff;color:#17263b}
+body[data-theme="light"] .lesson-link{color:#40536c}
+body[data-theme="light"] .lesson-link:hover,body[data-theme="light"] .lesson-link.active{background:#e4edf9;color:#17263b}
+body[data-theme="light"] pre,body[data-theme="light"] .output{background:#f5f8fc;color:#1d5947;border-color:#c5d4e5}
+body[data-theme="light"] .note{background:#fff8df;color:#634600}
+body[data-theme="light"] .secondary{background:#e6edf7;color:#24364e;border-color:#c3d1e2}
+body[data-theme="light"] .code-legend{color:#53677f}
+.theme-picker{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:12px}
+.theme-picker select{background:#142744;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:8px 10px}
+body[data-theme="light"] .theme-picker select{background:#fff;color:#17263b}
+.comment{color:#c4b5fd;font-style:italic;font-weight:600;background:rgba(196,181,253,.16);border-radius:4px;padding:1px 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.lesson-header{color:#ffd66b;font-weight:800;background:#292719;border-radius:4px;padding:1px 3px}
+body[data-theme="light"] .lesson-header{color:#805300;background:#fff0bd}
+body[data-theme="light"] .comment{color:#6d28d9;background:#ede9fe}
+
+
+
+/* Unified theme surfaces: make every major panel respond to the selected palette */
+body[data-theme="midnight"]{background:radial-gradient(circle at 80% 0%,#1c2854 0,transparent 32%),linear-gradient(135deg,#071123,#0b1730 55%,#111431);color:var(--text)}
+body[data-theme="ocean"]{background:radial-gradient(circle at 80% 0%,#145064 0,transparent 34%),linear-gradient(135deg,#04151d,#082733 55%,#0b3440);color:var(--text)}
+body[data-theme="violet"]{background:radial-gradient(circle at 80% 0%,#49306e 0,transparent 34%),linear-gradient(135deg,#120b22,#211437 55%,#2b1b43);color:var(--text)}
+body[data-theme="light"]{background:linear-gradient(135deg,#eef4fb,#dfeaf7 55%,#f5f1ff);color:var(--text)}
+body[data-theme] header{background:color-mix(in srgb,var(--bg) 88%,transparent);border-color:var(--line)}
+body[data-theme] aside{background:var(--panel);border-color:var(--line)}
+body[data-theme] .card{background:linear-gradient(145deg,var(--panel),var(--bg));border-color:var(--line);color:var(--text)}
+body[data-theme] .hero{background:linear-gradient(120deg,var(--panel2),var(--panel));border-color:var(--line)}
+body[data-theme] .hero p,body[data-theme] .explain,body[data-theme] .intro-list{color:var(--muted)}
+body[data-theme] .search{background:var(--bg);color:var(--text);border-color:var(--line)}
+body[data-theme] .lesson-link{color:var(--muted)}
+body[data-theme] .lesson-link:hover,body[data-theme] .lesson-link.active{background:var(--panel2);color:var(--text);border-color:var(--line)}
+body[data-theme] .logo{background:var(--panel2);border-color:var(--line)}
+body[data-theme] .pill{border-color:var(--line);color:var(--cyan)}
+body[data-theme] .track{background:var(--panel2)}
+body[data-theme] pre,body[data-theme] .output{background:var(--bg);color:var(--green);border-color:var(--line)}
+body[data-theme] .note{background:var(--panel2);color:var(--text);border-left-color:var(--yellow)}
+body[data-theme] .secondary{background:var(--panel2);color:var(--text);border-color:var(--line)}
+body[data-theme] .theme-picker select{background:var(--panel2);color:var(--text);border-color:var(--line)}
+body[data-theme] .group h3,body[data-theme] #introContent h3{color:var(--cyan)}
+body[data-theme="light"] .lesson-header{color:#805300;background:#fff0bd}
+body[data-theme="light"] .comment{color:#6d28d9}
+
+
+.intro-tab{background:linear-gradient(90deg,#173d5c,#282653);color:#eafaff;border:1px solid #45618b;margin-bottom:12px}
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:16px 0 22px}
+.intro-stat{background:var(--panel2);border:1px solid var(--line);border-radius:13px;padding:14px;display:flex;flex-direction:column;gap:5px}
+.intro-stat strong{font-size:clamp(17px,2vw,23px);color:var(--cyan);line-height:1.2}
+.intro-stat span{font-size:12px;color:var(--muted)}
+#introContent h3{margin:22px 0 7px;color:var(--cyan)}
+.intro-list{padding-left:22px;color:#d9e5f5}
+.intro-list li{margin:8px 0}
+.intro-link{display:inline-block;text-decoration:none;padding:10px 14px;border-radius:10px;color:var(--text);border:1px solid var(--line);background:var(--panel2);font-weight:700;font-size:13px}
+ 
+.quiz-tab{background:linear-gradient(90deg,#174b45,#253d65);color:#effff9;border:1px solid #3d8c7d;margin:0 0 10px}
+#quizContent{display:none}
+.quiz-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.quiz-meta{color:var(--muted);font-size:13px}
+.quiz-question{font-size:clamp(19px,2.5vw,25px);line-height:1.4;margin:18px 0}
+.quiz-option{display:block;width:100%;text-align:left;padding:13px 15px;margin:9px 0;border:1px solid var(--line);border-radius:12px;background:var(--panel2);color:var(--text);cursor:pointer;font:inherit}
+.quiz-option:hover{border-color:var(--cyan)}
+.quiz-option.selected{border:2px solid var(--cyan);background:var(--panel)}
+.quiz-option.correct{border-color:#28b978;background:rgba(40,185,120,.12)}
+.quiz-option.wrong{border-color:#e06a6a;background:rgba(224,106,106,.10)}
+.quiz-hint,.quiz-feedback,.quiz-result{padding:13px 15px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);margin:12px 0}
+.quiz-result{text-align:center;padding:28px}
+.cert-box{margin:18px auto 6px;max-width:420px;display:flex;flex-direction:column;gap:10px;text-align:left}
+.cert-box label{font-size:13px;color:var(--muted)}
+.cert-box input{padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:inherit;font-size:16px}
+.cert-btn{padding:13px 18px;border-radius:12px;border:0;font-weight:800;font-size:16px;cursor:pointer;background:linear-gradient(135deg,var(--purple),var(--cyan));color:#fff}
+.env-tab{background:linear-gradient(90deg,#4a3b17,#3a2a55);color:#fff8e6;border:1px solid #9a7b2f;margin:0 0 10px}
+.env-tab.active{outline:2px solid var(--cyan)}
+#envContent h3{margin:26px 0 8px;color:var(--cyan);scroll-margin-top:150px}
+#envContent h4{margin:0 0 6px}
+#envContent code{background:var(--panel2);padding:1px 6px;border-radius:6px;font-size:.92em}
+.env-chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.env-chips button{padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font-weight:700;font-size:13px;cursor:pointer}
+.env-chips button:hover{border-color:var(--cyan)}
+.env-code{position:relative;background:#07101f;color:#c9f7df;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0 14px;overflow:auto;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}
+.env-code .code-tools{position:sticky;float:right;top:0;margin:-6px -8px 0 8px;display:flex;gap:6px}.env-code .copy-btn{padding:4px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font-size:12px;cursor:pointer;font-weight:600}
+.env-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.env-card{background:var(--panel2);border:1px solid var(--line);border-radius:13px;padding:14px}
+.env-card p{margin:4px 0;font-size:14px;color:var(--muted)}
+.env-card .env-code{margin:8px 0 0}
+.env-table-wrap{overflow:auto}
+.env-table{border-collapse:collapse;width:100%;font-size:14px}
+.env-table th,.env-table td{border:1px solid var(--line);padding:9px 11px;text-align:left}
+.env-table th{background:var(--panel2);color:var(--cyan)}
+.env-steps li{margin:10px 0}
+.about-tab{background:linear-gradient(90deg,#ff2d87,#ff8a00 55%,#ffd400);color:#1a1033;font-weight:900;border:2px solid #fff3;margin:0 0 10px;box-shadow:0 0 0 0 #ff2d8780;animation:aboutGlow 2.4s ease-in-out infinite}
+.about-tab:hover{filter:brightness(1.08)}
+.about-tab,.about-tab.active{background:linear-gradient(90deg,#ff2d87,#ff8a00 55%,#ffd400)!important;color:#1a1033!important}
+.about-tab.active{outline:3px solid #fff;box-shadow:0 0 18px #ff8a00aa;animation:none}
+@keyframes aboutGlow{0%,100%{box-shadow:0 0 0 0 #ff2d8760}50%{box-shadow:0 0 16px 3px #ffb10090}}
+@media(prefers-reduced-motion:reduce){.about-tab{animation:none}}
+.about-img-link{display:block}
+.about-img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block;margin:12px 0}
+
+.path-wrap{margin:0 0 18px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel2)}
+.path-wrap h3{margin:0 0 4px!important}
+.path-scroll{padding:6px 0}
+#pathDiagram{display:flex;flex-direction:column;align-items:center}
+.path-box{box-sizing:border-box;width:100%;max-width:460px;min-height:84px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;padding:10px 14px;border:2px solid;border-radius:12px;color:#1f2937;text-align:center;font-size:14px;line-height:1.4}
+.path-box b{font-size:15px}
+.path-arrow{color:#94a3b8;font-size:18px;line-height:1.3}
+
+#explanation{white-space:pre-line}
+.group-focus{font-size:12px;line-height:1.4;color:var(--muted);margin:-2px 4px 8px}
+.quiz-score{font-size:clamp(38px,7vw,64px);font-weight:850;color:var(--cyan)}
+.quiz-controls{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.quiz-controls button,.quiz-mode{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--panel2);color:var(--text);cursor:pointer;font-weight:700}
+.quiz-mode.active{background:var(--purple);color:white;border-color:var(--purple)}
+.quiz-progress{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin:12px 0}
+.quiz-progress>div{height:100%;width:0;background:var(--cyan);transition:width .2s}
+@media(max-width:850px){.layout{grid-template-columns:1fr}aside{position:relative;top:auto;max-height:300px}.hero:after{font-size:90px}.progress-wrap{margin-top:12px}}
+.submit-quiz{background:linear-gradient(135deg,var(--purple),var(--cyan));color:#fff;border:0;font-weight:800}.submit-quiz:hover{filter:brightness(1.08);transform:translateY(-1px)}
+
+#quizNav{display:block!important;visibility:visible!important;position:sticky;bottom:0;z-index:50;width:100%;margin:14px 0 0;padding:12px 0 calc(12px + env(safe-area-inset-bottom));background:linear-gradient(180deg,transparent,var(--bg) 24%);pointer-events:none}
+#quizNav .quiz-nav-inner{display:flex!important;visibility:visible!important;opacity:1!important;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:12px;max-width:100%;pointer-events:auto}
+#quizNav button{display:inline-flex!important;visibility:visible!important;opacity:1!important;align-items:center;justify-content:center;min-width:126px;min-height:48px;padding:12px 20px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+#quizNav .quiz-submit{background:linear-gradient(135deg,var(--purple),var(--cyan));color:#fff;border:0}
+#quizNav button.quiz-arrow{flex:0 0 52px;width:52px;min-width:52px;height:52px;padding:0;border:0;border-radius:50%;font-size:20px;background:linear-gradient(135deg,var(--purple),var(--cyan));color:#fff}
+#quizNav button:disabled{opacity:.4!important;cursor:not-allowed}
+@media(max-width:600px){#quizNav .quiz-nav-inner{justify-content:center}#quizNav button{flex:1;min-width:0}}
+.link-ticker{margin-top:14px;overflow:hidden;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--panel) 80%,transparent)}.ticker-track{display:flex;width:max-content;animation:tickerScroll 40s linear infinite}.link-ticker:hover .ticker-track,.link-ticker:focus-within .ticker-track{animation-play-state:paused}.ticker-set{display:flex;align-items:center;flex-shrink:0}.ticker-set a{color:var(--cyan);font-size:13px;font-weight:600;text-decoration:none;padding:8px 18px;white-space:nowrap}.ticker-set a:hover{text-decoration:underline}.ticker-set a:after{content:"\25C6";color:var(--yellow);margin-left:36px}@keyframes tickerScroll{to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}.link-ticker{overflow-x:auto}}
+</style>
+<style>
+/* Telugu fonts: Noto Sans Telugu for reading text, Ramabhadra for the big titles; code stays monospace */
+body{font-family:"Noto Sans Telugu",Inter,system-ui,"Segoe UI",sans-serif;line-height:1.75}
+button,input,select,textarea{font-family:inherit}
+h1,h2,#title{font-family:"Ramabhadra","Noto Sans Telugu",sans-serif;font-weight:400;letter-spacing:.2px}
+.explain{font-size:16px;line-height:1.9}
+.note{line-height:1.8}
+.lesson-link{font-size:14px;line-height:1.5}
+.group h3{letter-spacing:.6px;text-transform:none;font-size:13px}
+pre,code,#code,.output{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Noto Sans Telugu",monospace}
+pre{line-height:1.8}
+.coming-soon{margin:12px 7px 2px;padding:10px 11px;border:1px dashed var(--line);border-radius:10px;font-size:12.5px;color:var(--muted);line-height:1.6}
+.coming-soon a{color:var(--cyan)}
+</style>
+</head>
+<body>
+<header><div class="top"><div class="brand"><div class="logo">🐍</div><div><div class="eyebrow">AI ప్రపంచం తెలుగులో · Python పునాదులు</div><h1>Python తెలుగులో: Zero-to-Practice</h1><p>ఒక్కో concept నేర్చుకోండి · అర్థం చేసుకోండి · run చేయండి · ముందుకు సాగండి</p></div></div><div class="pill" id="lessonCount"></div><label class="theme-picker">🎨 థీమ్ <select id="themeSelect" aria-label="రంగుల థీమ్ ఎంచుకోండి"><option value="midnight">Midnight</option><option value="ocean">Ocean</option><option value="violet">Violet</option><option value="light">Light</option></select></label></div><div class="progress-wrap"><div class="track"><div class="bar" id="progress"></div></div><div class="progress-label" id="progressText"></div></div><div class="link-ticker" aria-label="ఉపయోగకరమైన links"><div class="ticker-track"><div class="ticker-set"><a href="https://www.youtube.com/@AIPrapanchamInTelugu" target="_blank" rel="noopener noreferrer">▶ AI ప్రపంచం తెలుగులో (YouTube)</a><a href="https://srinipusuluri.github.io/python_live_tutor/" target="_blank" rel="noopener noreferrer">Python Zero-to-Practice (English)</a><a href="https://docs.python.org/3/tutorial/" target="_blank" rel="noopener noreferrer">Python Tutorial (docs.python.org)</a><a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer">Google Colab</a><a href="https://srinipusuluri.github.io/PyMaster/" target="_blank" rel="noopener noreferrer">PyMaster</a><a href="https://srinipusuluri.github.io/AIWorld/" target="_blank" rel="noopener noreferrer">AIWorld</a></div><div class="ticker-set" aria-hidden="true"><a tabindex="-1" href="https://www.youtube.com/@AIPrapanchamInTelugu" target="_blank" rel="noopener noreferrer">▶ AI ప్రపంచం తెలుగులో (YouTube)</a><a tabindex="-1" href="https://srinipusuluri.github.io/python_live_tutor/" target="_blank" rel="noopener noreferrer">Python Zero-to-Practice (English)</a><a tabindex="-1" href="https://docs.python.org/3/tutorial/" target="_blank" rel="noopener noreferrer">Python Tutorial (docs.python.org)</a><a tabindex="-1" href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer">Google Colab</a><a tabindex="-1" href="https://srinipusuluri.github.io/PyMaster/" target="_blank" rel="noopener noreferrer">PyMaster</a><a tabindex="-1" href="https://srinipusuluri.github.io/AIWorld/" target="_blank" rel="noopener noreferrer">AIWorld</a></div></div></div></header>
+<div class="layout"><aside><input class="search" id="search" placeholder="Python topic వెతకండి…"><div id="nav"></div><div class="coming-soon">📌 మొదటి 5 పాఠాలు సిద్ధం. మరిన్ని పాఠాలు త్వరలో వస్తాయి. కొత్త పాఠాల కోసం <a href="https://www.youtube.com/@AIPrapanchamInTelugu" target="_blank" rel="noopener">YouTube channel</a> ను subscribe చేయండి.</div></aside>
+<main><section class="hero"><span class="tag">మీ interactive తరగతి గది</span><h2 id="title">Python కు స్వాగతం</h2><p id="subtitle"></p></section>
+<div id="lessonContent"><section class="card"><h3>🎯 ఈ concept దేని గురించి?</h3><div class="explain" id="explanation"></div><p id="docs" style="margin-top:10px"></p><div class="note" id="tip"></div></section>
+<section class="card"><div class="code-head"><h3>⌨️ ఉదాహరణ కోడ్</h3><span>✏️ కోడ్ మీద click చేసి మార్చండి · తర్వాత Run నొక్కండి</span></div><div class="code-legend"><span><i class="swatch" style="background:#ffd66b"></i>పాఠం header comments</span><span><i class="swatch" style="background:#c4b5fd"></i>లోపల వివరించే comments</span></div><pre><code id="code" contenteditable="plaintext-only" spellcheck="false" autocapitalize="off" aria-label="మార్చగల Python కోడ్"></code></pre><div class="actions"><button class="run" id="run">▶ ఈ కోడ్ run చేయండి</button><button class="secondary" id="copyCode">📋 కోడ్ copy చేయండి</button><button class="secondary" id="colabBtn" title="కోడ్ copy చేసి కొత్త Google Colab notebook తెరుస్తుంది">☁️ Colab లో తెరవండి</button><button class="secondary" id="ghBtn" title="ఈ పాఠం source code ను GitHub లో తెరుస్తుంది">🐙 GitHub లో కోడ్ చూడండి</button><button class="secondary" id="reset">↺ అసలు ఉదాహరణ తిరిగి తెచ్చు</button><span class="runner-status" id="status">మీరు run చేసినప్పుడు Python engine load అవుతుంది</span></div><div class="output-label">లైవ్ output</div><div class="output" id="output"></div></section>
+<section class="card"><h3>🧠 ఇది గుర్తుంచుకోండి</h3><div class="explain" id="remember"></div></section>
+<div class="navrow"><button class="primary" id="prev" style="min-width:130px">← వెనుకకు</button><button class="primary" id="next" style="min-width:130px">తర్వాత →</button></div><p class="small">కోడ్ మీ browser లోనే Pyodide (WebAssembly గా మార్చిన Python) తో run అవుతుంది. మొదటిసారి run చేసేటప్పుడు Python runtime load కావడానికి internet కావాలి. ఏ server అవసరం లేదు.</p></div>
+</main></div>
+<script>
+const lessons = [
+{
+"g": "01 · మొదటి అడుగులు",
+"t": "వ్యాఖ్యలు (Comments)",
+"e": "Comments అంటే మనుషుల కోసం రాసే గమనికలు (notes). Program run అయ్యేటప్పుడు Python వాటిని పూర్తిగా పక్కన పెడుతుంది (ignore చేస్తుంది).\n\nఒక్క లైన్ comment కోసం # వాడండి. పెద్ద గమనిక కోసం ప్రతి లైన్‌నూ # తో మొదలుపెట్టవచ్చు, లేదా మొత్తం text ను triple quotes (''' ... ''' లేదా \"\"\" ... \"\"\") మధ్యలో రాయవచ్చు.\n\nమంచి comment కోడ్ ఏం చేస్తుందో మళ్ళీ చెప్పదు; ఆ step ఎందుకు ఉందో చెబుతుంది.",
+"tip": "ఏదైనా ఒక comment ను మార్చి చూడండి, లేదా మీ సొంత ''' ... ''' block జోడించండి. Output లో ఏ మార్పూ రాదు.",
+"m": "వేరొకరికి (మరియు కొన్ని రోజుల తర్వాత మీకే) కోడ్ సులభంగా అర్థం కావడానికి comments రాయండి. నిజానికి triple quotes లోని text ఒక string; దాన్ని ఏ variable లోనూ పెట్టకపోతే Python దాన్ని ఏమీ చేయదు. అధికారిక comment గుర్తు మాత్రం # ఒక్కటే.",
+"o": "Hello, Python!\nComments never change the output",
+"h": "# COMMENTS: # తో మొదలయ్యే లైన్లు మనుషుల కోసం రాసే గమనికలు. Python వాటిని ignore చేస్తుంది.\n# ----------------------------------------\n",
+"c": "# పాఠం కోడ్: ప్రతి step ను comments సహాయంతో అర్థం చేసుకోండి\n# ఒక్క లైన్ comment # తో మొదలై, ఆ లైన్ చివరి వరకు ఉంటుంది\nprint(\"Hello, Python!\")  # Comment ను కోడ్ లైన్ చివర కూడా రాయవచ్చు\n\n# Python లో multi-line comment కి ప్రత్యేక గుర్తు లేదు. రెండు సాధారణ పద్ధతులు:\n# 1) ప్రతి లైన్ మొదట్లో # పెట్టండి\n# ఇది ఒక పెద్ద గమనికలో మొదటి లైన్\n# ఇది అదే గమనికలో రెండో లైన్\n\n# 2) Text ను triple quotes మధ్య రాయండి\n\"\"\"\nఇది triple double quotes తో రాసిన multi-line comment.\nదీన్ని ఎన్ని లైన్లైనా రాయవచ్చు.\nPython దీన్ని సాదా text గా చదివి, ఏమీ చేయదు.\n\"\"\"\n\nprint(\"Comments never change the output\")  # ఈ లైన్, మొదటి print() మాత్రమే run అవుతాయి",
+"f": "01_first_steps/01_01_comments.py"
+},
+{
+"g": "01 · మొదటి అడుగులు",
+"t": "print() స్టేట్‌మెంట్",
+"e": "print() సమాచారాన్ని output భాగంలో చూపిస్తుంది. Text, సంఖ్యలు, True/False, lists, variables, ఒకేసారి చాలా విలువలు, ఇలా అన్నింటినీ చూపించగలదు.\n\nText ను quotes (\" \" లేదా ' ') లోపల రాయాలి. Layout మార్చడానికి sep, end వాడండి. ఒక వాక్యం లోపల విలువలు పెట్టడానికి f-string (f\"...{variable}...\") వాడండి.\n\nPython తెలుగు text ను కూడా సులభంగా print చేయగలదు.",
+"tip": "Quotes లోపల ఉన్నది string (text). Quotes లేని విలువలు సంఖ్యలు లేదా variables కావచ్చు. { } placeholders వాడాలంటే quotes ముందు f పెట్టండి.",
+"m": "ఏదైనా result చూపించాలన్నా, ఒక విలువను పరిశీలించాలన్నా print() వాడండి. సందేశాలు తయారుచేసేటప్పుడు f\"Hello {name}\" లాంటి f-strings వాడటం అన్నిటికంటే సులభం.",
+"o": "Welcome to Python!\nనమస్కారం! Python తెలుగు కూడా print చేస్తుంది\n15\n3.14\nTrue\nNone\nHello Ravi\nName: Ravi Age: 16\n[1, 2, 3]\n{'city': 'Hyderabad'}\na-b-c\nLoading...done\n\nLine 1\nLine 2\nTab\tseparated\nHe said \"hi\"\nHello Ravi, you are 16 years old.\nNext year you will be 17\nPrice: 19.50\nRAVI scored 92%",
+"h": "# OUTPUT: print() విలువలను output లో చూపిస్తుంది. Strings (text) quotes లోపల ఉండాలి.\n# ----------------------------------------\n",
+"c": "# పాఠం కోడ్: ప్రతి step ను comments సహాయంతో అర్థం చేసుకోండి\n# 1. రకరకాల విలువలు\nprint(\"Welcome to Python!\")  # String (text) ఎప్పుడూ quotes లోపల ఉంటుంది\nprint(\"నమస్కారం! Python తెలుగు కూడా print చేస్తుంది\")  # తెలుగు text కూడా ఓకే\nprint(10 + 5)  # సంఖ్య: Python ముందు 10 + 5 లెక్కించి, తర్వాత 15 చూపిస్తుంది\nprint(3.14)  # దశాంశ సంఖ్య (float)\nprint(True)  # Boolean విలువ (True లేదా False)\nprint(None)  # None అంటే \"విలువ లేదు\"\n\n# 2. Variables, ఒకేసారి చాలా విలువలు\nname = \"Ravi\"  # name కు ఒక విలువ ఇస్తున్నాం\nage = 16  # age కు ఒక విలువ ఇస్తున్నాం\nprint(\"Hello\", name)  # Commas తో వేరు చేసిన విలువల మధ్య ఒక space వస్తుంది\nprint(\"Name:\", name, \"Age:\", age)  # Text, variables ను ఒకే print() లో కలపవచ్చు\n\n# 3. Collections రాసినట్టే print అవుతాయి\nprint([1, 2, 3])  # ఒక list\nprint({\"city\": \"Hyderabad\"})  # ఒక dictionary\n\n# 4. sep, end తో layout మార్చండి\nprint(\"a\", \"b\", \"c\", sep=\"-\")  # sep విలువల మధ్య గుర్తును మారుస్తుంది (default: space)\nprint(\"Loading\", end=\"...\")  # end text తర్వాత ఏం రావాలో చెబుతుంది (default: కొత్త లైన్)\nprint(\"done\")  # end=\"...\" వల్ల ఇది అదే లైన్‌లో కొనసాగుతుంది\nprint()  # ఖాళీ print() ఒక ఖాళీ లైన్ ఇస్తుంది\nprint(\"Line 1\\nLine 2\")  # \\n text లోపల కొత్త లైన్ మొదలుపెడుతుంది\nprint(\"Tab\\tseparated\")  # \\t ఒక tab ఖాళీ ఇస్తుంది\nprint('He said \"hi\"')  # Single quotes వాడితే లోపల double quotes రాయవచ్చు\n\n# 5. f-strings: quotes ముందు f రాయండి, variables ను { } లోపల పెట్టండి\nprint(f\"Hello {name}, you are {age} years old.\")  # {name}, {age} వాటి విలువలతో మారిపోతాయి\nprint(f\"Next year you will be {age + 1}\")  # { } లోపల లెక్కలు కూడా చేయవచ్చు\nprice = 19.5  # ఒక దశాంశ సంఖ్య\nprint(f\"Price: {price:.2f}\")  # :.2f సరిగ్గా 2 దశాంశ స్థానాలు చూపిస్తుంది\nprint(f\"{name.upper()} scored {92/100:.0%}\")  # Methods, percentages కూడా వాడవచ్చు",
+"f": "01_first_steps/01_02_print_statement.py"
+},
+{
+"g": "01 · మొదటి అడుగులు",
+"t": "వేరియబుల్స్ (Variables)",
+"e": "Variable అంటే ఒక విలువకు పెట్టిన పేరు. ఒక డబ్బా మీద అతికించిన label లాగా అనుకోండి: label (పేరు) చూసి లోపల ఉన్న విలువను మళ్ళీ మళ్ళీ వాడుకోవచ్చు.\n\n= (assignment operator) ఒక పేరును ఒక విలువకు జతచేస్తుంది. Program run అవుతున్నప్పుడే Python ఆ విలువ type ను తనంతట తానే గుర్తిస్తుంది, కాబట్టి ముందుగా type చెప్పాల్సిన అవసరం లేదు.",
+"tip": "పేర్లలో పెద్ద, చిన్న అక్షరాల తేడా ఉంటుంది (Age, age రెండూ వేరు). అర్థం ముఖ్యమైనప్పుడు x లాంటి పేర్ల బదులు student_name లాంటి స్పష్టమైన పేర్లు వాడండి.",
+"m": "చదవడానికి సులభమైన పేర్లు ఎంచుకోండి. ఒక్క = విలువను ఇస్తుంది (assign చేస్తుంది); రెండు విలువలు సమానమా అని అది పరీక్షించదు.",
+"o": "Ravi\n16\n92.5",
+"h": "# VARIABLE: = తో విలువ ఇచ్చినప్పుడే Python variable ను సృష్టిస్తుంది. వేరే declaration keyword అవసరం లేదు.\n# NAMING: snake_case వాడండి; పేరు అక్షరం లేదా _ తో మొదలవ్వాలి; spaces, Python keywords వద్దు.\n# EXAMPLES: student_name (str), age (int), score (float). పేర్లు case-sensitive.\n# ----------------------------------------\n",
+"c": "# పాఠం కోడ్: ప్రతి step ను comments సహాయంతో అర్థం చేసుకోండి\n# Variable కు విలువ ఇవ్వడం: name = value\nstudent_name = \"Ravi\"  # str: text కోసం Python లో ఉన్న class\nage = 16              # int: పూర్ణ సంఖ్యల కోసం\nscore = 92.5           # float: దశాంశ సంఖ్యల కోసం\nprint(student_name)   # Variable లో ఉన్న విలువను చూపిస్తుంది\nprint(age)  # ఈ విలువను output లో చూపిస్తుంది\nprint(score)  # ఈ విలువను output లో చూపిస్తుంది",
+"f": "01_first_steps/01_03_variables.py"
+},
+{
+"g": "01 · మొదటి అడుగులు",
+"t": "డేటా టైప్స్ (Data types)",
+"e": "Data type ఒక విలువ ఏ రకమైనదో చెబుతుంది. మొదట్లో నేర్చుకోవాల్సిన ముఖ్యమైన types ఇవి:\n• int: పూర్ణ సంఖ్యలు (16, -3, 2026)\n• float: దశాంశ సంఖ్యలు (19.99, 3.14)\n• str: text (\"Ravi\", \"నమస్కారం\")\n• bool: True లేదా False\n• NoneType: విలువ లేదు (None)",
+"tip": "ఒక విలువ type తెలుసుకోవడానికి type(value) వాడండి.",
+"m": "విలువ type బట్టి దానితో ఏం చేయవచ్చో నిర్ణయమవుతుంది. Python లో dynamic typing ఉంటుంది: ఒక పేరు తర్వాత వేరే type విలువను కూడా సూచించవచ్చు.",
+"o": "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>\n<class 'NoneType'>",
+"h": "# DATA TYPES: int = పూర్ణ సంఖ్య; float = దశాంశ సంఖ్య; str = text; bool = True/False; NoneType = విలువ లేదు.\n# type(value) తో ఒక విలువ type చూడవచ్చు. Python dynamically typed language.\n# ----------------------------------------\n",
+"c": "# పాఠం కోడ్: ప్రతి step ను comments సహాయంతో అర్థం చేసుకోండి\nage = 16             # int: పూర్ణ సంఖ్యలు\nprice = 19.99        # float: దశాంశ సంఖ్యలు\nname = \"Ravi\"        # str: text\nis_student = True   # bool: True లేదా False\nnothing = None       # NoneType: విలువ లేదని చెబుతుంది\nprint(type(age))     # type(): ఒక విలువ type ను చెప్పే built-in function\nprint(type(price))  # ఈ విలువను output లో చూపిస్తుంది\nprint(type(name))  # ఈ విలువను output లో చూపిస్తుంది\nprint(type(is_student))  # ఈ విలువను output లో చూపిస్తుంది\nprint(type(nothing))  # ఈ విలువను output లో చూపిస్తుంది",
+"f": "01_first_steps/01_04_data_types.py"
+},
+{
+"g": "01 · మొదటి అడుగులు",
+"t": "ఆపరేటర్లు (Operators)",
+"e": "Operators విలువల మీద పనులు చేస్తాయి.\n• Arithmetic operators లెక్కలు చేస్తాయి (+ - * / %).\n• Comparison operators రెండు విలువలను పోలుస్తాయి (== != > <).\n• Logical operators షరతులను (conditions) కలుపుతాయి (and, or, not).\n• Assignment operators variables ను update చేస్తాయి (= +=).",
+"tip": "Operators ను ఆరు గుంపులుగా గుర్తుంచుకోండి: arithmetic, comparison, logical, assignment, membership, identity. % అంటే భాగహారంలో వచ్చే శేషం (remainder).",
+"m": "= (assignment), == (comparison) మధ్య తేడా బాగా గుర్తుంచుకోండి.",
+"o": "Add: 13\nMultiply: 30\nRemainder: 1\nGreater? True\nBoth true? True",
+"h": "# OPERATORS: arithmetic (+ - * /), comparison (== != > <), logical (and/or/not), assignment (= +=), membership (in), identity (is).\n# ----------------------------------------\n",
+"c": "# పాఠం కోడ్: ప్రతి step ను comments సహాయంతో అర్థం చేసుకోండి\na = 10  # a కు ఒక విలువ ఇస్తున్నాం\nb = 3  # b కు ఒక విలువ ఇస్తున్నాం\nprint(\"Add:\", a + b)  # కూడిక\nprint(\"Multiply:\", a * b)  # గుణకారం\nprint(\"Remainder:\", a % b)  # 10 ని 3 తో భాగిస్తే వచ్చే శేషం\nprint(\"Greater?\", a > b)  # a, b కంటే పెద్దదా? (True/False)\nprint(\"Both true?\", a > 5 and b < 5)  # రెండు షరతులూ నిజమేనా?",
+"f": "01_first_steps/01_05_operators.py"
+}
+];
+const GH_BASE="https://github.com/srinipusuluri/python_live_tutor_telugu/blob/main/";
+const COLAB_URL="https://colab.research.google.com/notebook#create=true";
+let current=0, pyodide=null, loading=null;
+const $=id=>document.getElementById(id);
+function esc(s){return s.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");}
+function fullCode(l){return l.h+l.c;}
+// Lines before the "# ----" separator are the lesson header (yellow); other comments are purple
+function highlightPython(source){
+ function commentStart(line){
+  let q=null;
+  for(let i=0;i<line.length;i++){
+   const ch=line[i];
+   if(q){ if(ch==="\\"){i++;} else if(ch===q){q=null;} }
+   else if(ch==='"'||ch==="'"){q=ch;}
+   else if(ch==="#"){return i;}
+  }
+  return -1;
+ }
+ const lines=source.split("\n");
+ const sep=lines.findIndex(x=>x.startsWith("# ----"));
+ return lines.map((line,n)=>{
+  const idx=commentStart(line);
+  if(idx<0) return esc(line);
+  const code=line.slice(0,idx), note=line.slice(idx);
+  const isHeader=code.trim()===""&&sep>=0&&n<=sep;
+  return esc(code)+`<span class="${isHeader?"lesson-header":"comment"}">${esc(note)}</span>`;
+ }).join("\n");
+}
+function renderNav(filter=""){
+ const nav=$("nav");nav.innerHTML="";let last="";
+ lessons.forEach((l,i)=>{
+  if(filter && !(l.t+" "+l.g).toLowerCase().includes(filter.toLowerCase())) return;
+  if(l.g!==last){const group=document.createElement("div");group.className="group";group.innerHTML=`<h3>${l.g}</h3>`;nav.appendChild(group);last=l.g;}
+  const group=nav.lastElementChild;const b=document.createElement("button");b.className="lesson-link"+(i===current?" active":"");b.innerHTML=`<span class="num">${String(i+1).padStart(2,"0")}</span><span>${l.t}</span>`;b.onclick=()=>show(i);group.appendChild(b);
+ });
+}
+function ghLinks(l){
+ const folder=l.f.split("/")[0],file=l.f.split("/")[1];
+ const a=(u,t)=>`<a href="${GH_BASE}${u}" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">${t}</a>`;
+ return `🐙 GitHub లో కోడ్: ${a(l.f,file)} · ${a(folder+"/README.md","ఎలా run చేయాలి (local, VS Code, Colab)")}`;
+}
+function expected(l){return "ఆశించిన output (Expected output):\n"+l.o;}
+function show(i){
+ current=Math.max(0,Math.min(lessons.length-1,i));const l=lessons[current];
+ $("title").textContent=l.t;$("subtitle").textContent=`పాఠం ${current+1}: ${l.t}. చదవండి, కోడ్ మార్చి ప్రయత్నించండి, సిద్ధమైనప్పుడు ముందుకు సాగండి.`;
+ $("explanation").textContent=l.e;$("docs").innerHTML=ghLinks(l);$("tip").textContent="💡 విద్యార్థి చిట్కా: "+l.tip;
+ $("code").innerHTML=highlightPython(fullCode(l));$("output").textContent=expected(l);$("remember").textContent=l.m;
+ $("copyCode").textContent="📋 కోడ్ copy చేయండి";$("colabBtn").textContent="☁️ Colab లో తెరవండి";
+ $("progress").style.width=((current+1)/lessons.length*100)+"%";$("progressText").textContent=`పాఠం ${current+1} / ${lessons.length}`;
+ $("prev").disabled=current===0;$("prev").style.opacity=current===0?".45":"1";
+ $("next").textContent=current===lessons.length-1?"🎉 5 పాఠాలు పూర్తి":"తర్వాత →";
+ renderNav($("search").value);
+}
+async function getPython(){
+ if(pyodide)return pyodide;
+ if(loading)return loading;
+ $("status").textContent="Python runtime load అవుతోంది…";
+ loading=(async()=>{if(!window.loadPyodide){await new Promise((resolve,reject)=>{const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js";s.onload=resolve;s.onerror=()=>reject(Error("Pyodide load కాలేదు. మీ internet connection చూడండి."));document.head.appendChild(s);});}
+ pyodide=await loadPyodide();return pyodide;})();
+ try{return await loading;}catch(e){loading=null;throw e;}
+}
+async function copyText(text){
+ try{if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(text);return true;}}catch(e){}
+ try{const ta=document.createElement("textarea");ta.value=text;ta.style.cssText="position:fixed;opacity:0";document.body.appendChild(ta);ta.select();const ok=document.execCommand("copy");ta.remove();return ok;}catch(e){return false;}
+}
+$("copyCode").onclick=async()=>{
+ const btn=$("copyCode"),cell=$("code").textContent;
+ if(await copyText(cell)){btn.textContent="✅ Copy అయింది";setTimeout(()=>btn.textContent="📋 కోడ్ copy చేయండి",2000);}
+ else $("output").textContent="కింది కోడ్ ను copy చేసి, Colab cell లో paste చేయండి.\n\n"+cell;
+};
+$("colabBtn").onclick=async()=>{
+ const btn=$("colabBtn"),cell=$("code").textContent;
+ const ok=await copyText(cell);
+ window.open(COLAB_URL,"_blank","noopener");
+ if(ok){btn.textContent="✅ Copy అయింది · Colab లో paste చేయండి";setTimeout(()=>btn.textContent="☁️ Colab లో తెరవండి",3500);
+  $("output").textContent="✅ కోడ్ copy అయింది. కొత్త Colab tab లో మొదటి cell మీద click చేసి, paste (Ctrl+V లేదా Cmd+V) చేసి, Shift+Enter నొక్కండి.";}
+ else $("output").textContent="కింది కోడ్ ను Colab cell లో paste చేసి Shift+Enter నొక్కండి.\n\n"+cell;
+};
+$("run").onclick=async()=>{
+ const btn=$("run");btn.disabled=true;$("output").textContent="Python మొదలవుతోంది…";
+ try{const py=await getPython();$("status").textContent="Python సిద్ధంగా ఉంది";
+ window.__pyout="";window.__pyerr="";
+ py.setStdout({batched:s=>{window.__pyout+=s+"\n";}});py.setStderr({batched:s=>{window.__pyerr+=s+"\n";}});
+ py.setStdin({stdin:()=>window.prompt("ఒక విలువ ఇవ్వండి:") ?? ""});
+ await py.runPythonAsync($("code").textContent);
+ $("output").textContent=window.__pyout.trimEnd()||"(కోడ్ సరిగ్గా run అయింది, కానీ print చేసింది ఏమీ లేదు.)";
+ if(window.__pyerr)$("output").textContent+="\n"+window.__pyerr;
+ }catch(err){$("output").textContent="Python error (లోపం):\n"+err.message;$("status").textContent="కోడ్ సరిచూసి మళ్ళీ ప్రయత్నించండి";}
+ finally{btn.disabled=false;}
+};
+$("ghBtn").onclick=()=>window.open(GH_BASE+lessons[current].f,"_blank","noopener");
+$("reset").onclick=()=>{$("code").innerHTML=highlightPython(fullCode(lessons[current]));$("output").textContent=expected(lessons[current]);};
+(function(){
+ const code=$("code");
+ function getCaret(){const sel=getSelection();if(!sel.rangeCount)return 0;const r=sel.getRangeAt(0);const pre=document.createRange();pre.selectNodeContents(code);pre.setEnd(r.endContainer,r.endOffset);return pre.toString().length;}
+ function setCaret(pos){const w=document.createTreeWalker(code,NodeFilter.SHOW_TEXT);let n,c=0;while((n=w.nextNode())){const l=n.nodeValue.length;if(c+l>=pos){const r=document.createRange();r.setStart(n,pos-c);r.collapse(true);const s=getSelection();s.removeAllRanges();s.addRange(r);return;}c+=l;}}
+ function recolor(){const pos=getCaret();code.innerHTML=highlightPython(code.textContent);setCaret(pos);}
+ code.addEventListener("input",e=>{if(!e.isComposing)recolor();});
+ code.addEventListener("keydown",e=>{if(e.key==="Tab"){e.preventDefault();document.execCommand("insertText",false,"    ");}});
+})();
+$("prev").onclick=()=>show(current-1);
+$("next").onclick=()=>{if(current===lessons.length-1){window.openYtFlash&&window.openYtFlash(true);}else{show(current+1);window.scrollTo({top:0,behavior:"smooth"});}};
+$("search").addEventListener("input",e=>renderNav(e.target.value));
+$("lessonCount").textContent=lessons.length+" పాఠాలు";
+const themeSelect=$("themeSelect");
+const validThemes=["midnight","ocean","violet","light"];
+const savedTheme=(()=>{try{return localStorage.getItem("python-telugu-theme")||"midnight"}catch(e){return "midnight"}})();
+const initialTheme=validThemes.includes(savedTheme)?savedTheme:"midnight";
+document.body.dataset.theme=initialTheme;themeSelect.value=initialTheme;
+themeSelect.addEventListener("change",()=>{const s=validThemes.includes(themeSelect.value)?themeSelect.value:"midnight";document.body.dataset.theme=s;themeSelect.value=s;try{localStorage.setItem("python-telugu-theme",s)}catch(e){}});
+show(0);
+</script>
+<style>
+  .creator-footer{margin:28px 0 0;padding:22px 18px;text-align:center;border-top:1px solid var(--line,rgba(148,163,184,.22));color:var(--muted,#94a3b8);font-size:13px}
+  .creator-footer a{color:var(--accent,#60a5fa);font-weight:700;text-decoration:none}
+  .creator-footer a:hover{text-decoration:underline}
+  .copyright-note{margin:10px auto 0;max-width:780px;font-size:12px;line-height:1.7;opacity:.9}
+</style>
+<footer class="creator-footer">
+  తయారు చేసినవారు <a href="https://www.linkedin.com/in/pusulurisrinivasa/" target="_blank" rel="noopener noreferrer">Srini Pusuluri</a> · <a href="https://www.youtube.com/@AIPrapanchamInTelugu" target="_blank" rel="noopener noreferrer">AI ప్రపంచం తెలుగులో (YouTube)</a>
+  <div class="copyright-note">© 2026 Srini Pusuluri. అన్ని హక్కులు ప్రత్యేకించబడ్డాయి. ఈ portal వ్యక్తిగత అభ్యాసం, విద్య కోసం మాత్రమే ఉచితం. వ్రాతపూర్వక అనుమతి లేకుండా దీని content ను పూర్తిగా గానీ, కొంత భాగం గానీ వ్యాపారానికి వాడటం, అమ్మడం, డబ్బుకు పంచడం అనుమతించబడదు.</div>
+</footer>
+<!-- YouTube subscribe flash page -->
+<style>
+#ytFlash{position:fixed;inset:0;z-index:1000;display:none;overflow:auto;padding:18px;background:#040a16e6;backdrop-filter:blur(8px)}
+#ytFlash.open{display:flex}
+#ytFlash .box{margin:auto;width:100%;max-width:440px;text-align:center;padding:30px 24px 22px;border-radius:22px;background:linear-gradient(145deg,#163b58,#30245e);border:1px solid #45608b;color:#eef5ff;box-shadow:0 24px 70px #000a}
+#ytFlash svg{width:74px;height:52px}
+#ytFlash h2{margin:14px 0 6px;font-size:26px;line-height:1.45}
+#ytFlash p{margin:8px 0;color:#d4e4f7}
+#ytFlash .done{display:none;margin:12px 0;padding:12px;border-radius:12px;background:#1d3a2c;border:1px solid #66e3a366;color:#c9f7dd;font-weight:700}
+#ytFlash.finished .done{display:block}
+#ytFlash .sub{display:block;margin:6px 0 10px;padding:14px;border-radius:12px;background:#e00;color:#fff;font-weight:800;font-size:17px;text-decoration:none}
+#ytFlash .sub:hover{background:#c00}
+#ytFlash .skip{background:transparent;color:#a8bad2;text-decoration:underline}
+</style>
+<div id="ytFlash" role="dialog" aria-modal="true" aria-labelledby="ytTitle">
+  <div class="box">
+    <svg viewBox="0 0 74 52" aria-hidden="true"><rect width="74" height="52" rx="14" fill="#e00"/><path d="M30 15v22l19-11z" fill="#fff"/></svg>
+    <div class="done">🎉 అభినందనలు! మీరు మొదటి 5 పాఠాలు పూర్తి చేశారు. మరిన్ని పాఠాలు త్వరలో.</div>
+    <h2 id="ytTitle">AI ప్రపంచం తెలుగులో channel ను subscribe చేయండి</h2>
+    <p>AI, Python ని సులభమైన తెలుగులో నేర్చుకోండి.</p>
+    <a class="sub" href="https://www.youtube.com/@AIPrapanchamInTelugu?sub_confirmation=1" target="_blank" rel="noopener">YouTube లో Subscribe చేయండి</a>
+    <button type="button" class="skip">తరగతి గదికి వెళ్ళండి</button>
+  </div>
+</div>
+<script>
+(function(){
+  var f=document.getElementById('ytFlash'),skip=f.querySelector('.skip'),sub=f.querySelector('.sub'),key='ytFlashSeenTelugu';
+  function close(){f.classList.remove('open');f.classList.remove('finished');try{sessionStorage.setItem(key,'1')}catch(e){}}
+  window.openYtFlash=function(finished){f.classList.toggle('finished',!!finished);f.classList.add('open');sub.focus();};
+  skip.addEventListener('click',close);
+  sub.addEventListener('click',close);
+  f.addEventListener('click',function(e){if(e.target===f)close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+  try{if(sessionStorage.getItem(key))return}catch(e){}
+  window.openYtFlash(false);
+})();
+</script>
+</body></html>

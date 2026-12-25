@@ -1,0 +1,47 @@
+# 05 · డేటా స్ట్రక్చర్లు (Data structures)
+
+[Python Zero-to-Practice తెలుగు](https://srinipusuluri.github.io/python_live_tutor_telugu/) లోని **05 · డేటా స్ట్రక్చర్లు** భాగానికి run చేయగల source code ఇది.
+Tutor లోని ప్రతి పాఠం ఇక్కడ ఒక `.py` file.
+
+| File | పాఠం | కావలసినవి |
+|---|---|---|
+| `05_01_list.py` | జాబితా (List) | - |
+| `05_02_tuple.py` | టపుల్ (Tuple) | - |
+| `05_03_set.py` | సెట్ (Set) | - |
+| `05_04_dictionary.py` | డిక్షనరీ (Dictionary) | - |
+
+ప్రతి file పైభాగంలోని docstring లో పాఠం వివరణ, **ఆశించిన output** ఉంటాయి.
+అదనపు packages అవసరం లేదు, Python 3.8 లేదా కొత్త version చాలు.
+
+---
+
+## 1. మీ computer లో run చేయండి (terminal)
+
+1. Python ఉందో చూడండి: `python --version` (లేదా `python3 --version`). లేకపోతే <https://www.python.org/downloads/> నుంచి install చేయండి.
+2. కోడ్ తెచ్చుకోండి:
+   ```bash
+   git clone https://github.com/srinipusuluri/python_live_tutor_telugu.git
+   cd python_live_tutor_telugu/05_data_structures
+   ```
+3. ఒక పాఠం run చేయండి:
+   ```bash
+   python 05_01_list.py        # macOS/Linux లో అవసరమైతే python3 వాడండి
+   ```
+
+## 2. VS Code లో run చేయండి
+
+1. [VS Code](https://code.visualstudio.com/) install చేసి, Extensions (`Ctrl+Shift+X`) నుంచి Microsoft **Python** extension జోడించండి.
+2. **File → Open Folder…** తో `python_live_tutor_telugu/05_data_structures` folder తెరవండి.
+3. ఒక పాఠం file తెరిచి, పైన కుడివైపు **▶ Run Python File** నొక్కండి. Output **Terminal** లో కనిపిస్తుంది.
+
+## 3. Google Colab లో run చేయండి
+
+1. <https://colab.research.google.com> లో **New notebook** నొక్కండి.
+2. GitHub లో ఒక పాఠం file తెరిచి, కోడ్ copy చేసి ఒక code cell లో paste చేయండి.
+3. `Shift+Enter` నొక్కండి. Output cell కింద కనిపిస్తుంది.
+
+---
+
+## మీరే ప్రయత్నించండి
+
+ఒక విలువను మార్చి, save చేసి, file ను మళ్ళీ run చేయండి. ఏం మారిందో గమనించండి.

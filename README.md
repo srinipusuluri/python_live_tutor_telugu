@@ -28,15 +28,23 @@
 | 🐙 | **GitHub లో కోడ్** | ప్రతి పాఠానికి ఒక `.py` file, local / VS Code / Colab లో run చేసే విధానం |
 | 🌗 | **థీమ్‌లు** | Midnight, Ocean, Violet, Light |
 
-## 🧭 పాఠాలు (ప్రస్తుతం)
+## 🧭 పాఠాలు (ప్రస్తుతం 52)
 
-| # | పాఠం | Code |
-|---|---|---|
-| 01 | వ్యాఖ్యలు (Comments) | [`01_01_comments.py`](01_first_steps/01_01_comments.py) |
-| 02 | print() స్టేట్‌మెంట్ | [`01_02_print_statement.py`](01_first_steps/01_02_print_statement.py) |
-| 03 | వేరియబుల్స్ (Variables) | [`01_03_variables.py`](01_first_steps/01_03_variables.py) |
-| 04 | డేటా టైప్స్ (Data types) | [`01_04_data_types.py`](01_first_steps/01_04_data_types.py) |
-| 05 | ఆపరేటర్లు (Operators) | [`01_05_operators.py`](01_first_steps/01_05_operators.py) |
+| # | భాగం | పాఠాలు | సంఖ్య | Code folder |
+|---|---|---|---|---|
+| 01 | మొదటి అడుగులు | 1-5 | 5 | [`01_first_steps`](01_first_steps/) |
+| 02 | ఇన్‌పుట్ & నిర్ణయాలు | 6-8 | 3 | [`02_input_and_decisions`](02_input_and_decisions/) |
+| 03 | లూప్స్ & నియంత్రణ | 9-14 | 6 | [`03_loops_and_control`](03_loops_and_control/) |
+| 04 | ఫంక్షన్లు | 15-17 | 3 | [`04_functions`](04_functions/) |
+| 05 | డేటా స్ట్రక్చర్లు | 18-21 | 4 | [`05_data_structures`](05_data_structures/) |
+| 06 | స్ట్రింగ్స్ & కలెక్షన్లు | 22-26 | 5 | [`06_strings_and_collections`](06_strings_and_collections/) |
+| 07 | ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | 27-35 | 9 | [`07_object_oriented_python`](07_object_oriented_python/) |
+| 08 | ఫైల్స్ & ఎర్రర్లు | 36-39 | 4 | [`08_files_and_errors`](08_files_and_errors/) |
+| 09 | ఇంపోర్ట్స్ & ప్యాకేజీలు | 40-46 | 7 | [`09_imports_and_packages`](09_imports_and_packages/) |
+| 10 | Python లైబ్రరీలు | 47-52 | 6 | [`10_python_libraries`](10_python_libraries/) |
+| | **మొత్తం** | **1-52** | **52** | **10 folders** |
+
+ప్రతి folder లో ఒక్కో పాఠానికి ఒక `.py` file, run చేసే విధానం చెప్పే `README.md` ఉన్నాయి. `10_python_libraries` కి `requirements.txt` కూడా ఉంది. TensorFlow, PyTorch పాఠాలు browser లో run కావు; వాటి Run బటన్ Google Colab తెరుస్తుంది.
 
 మరిన్ని పాఠాలు త్వరలో వస్తాయి.
 
@@ -48,7 +56,7 @@ cd python_live_tutor_telugu
 python -m http.server 8000   # తర్వాత http://localhost:8000 తెరవండి
 ```
 
-ఒక్కో పాఠం కోడ్ run చేసే విధానం [`01_first_steps/README.md`](01_first_steps/README.md) లో ఉంది.
+ఒక్కో పాఠం కోడ్ run చేసే విధానం ప్రతి folder లోని `README.md` లో ఉంది.
 
 ## 👤 రచయిత
 

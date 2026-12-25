@@ -1,7 +1,7 @@
 # 01 · మొదటి అడుగులు (First steps)
 
 [Python Zero-to-Practice తెలుగు](https://srinipusuluri.github.io/python_live_tutor_telugu/) లోని **01 · మొదటి అడుగులు** భాగానికి run చేయగల source code ఇది.
-Tutor లోని ప్రతి పాఠం ఇక్కడ ఒక `.py` file, `01_<పాఠం>_<పేరు>.py` అనే పేరుతో.
+Tutor లోని ప్రతి పాఠం ఇక్కడ ఒక `.py` file.
 
 | File | పాఠం | కావలసినవి |
 |---|---|---|

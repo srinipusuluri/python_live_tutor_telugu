@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 09 ఇంపోర్ట్స్ & ప్యాకేజీలు | పాఠం 41: import as తో మారుపేరు (alias)
+"""Python Zero-to-Practice (తెలుగు) | 09 · ఇంపోర్ట్స్ & ప్యాకేజీలు | పాఠం 41: import as తో మారుపేరు (alias)
 
 as keyword, import చేసిన module కు లేదా object కు ఒక చిన్న local పేరు (alias, అంటే మారుపేరు) ఇస్తుంది. Data science లో aliases చాలా సాధారణం, ఉదాహరణకు import numpy as np, import pandas as pd.
 

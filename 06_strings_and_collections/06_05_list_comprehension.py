@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 06 స్ట్రింగ్స్ & కలెక్షన్లు | పాఠం 26: లిస్ట్ కాంప్రహెన్షన్ (List comprehension)
+"""Python Zero-to-Practice (తెలుగు) | 06 · స్ట్రింగ్స్ & కలెక్షన్లు | పాఠం 26: లిస్ట్ కాంప్రహెన్షన్ (List comprehension)
 
 List comprehension ఒక iterable (ఉదాహరణకు ఒక list) నుంచి కొత్త list ను ఒకే చిన్న expression లో తయారుచేస్తుంది. అందులో ప్రతి item ను మార్చే పని (transformation), కావాలంటే ఒక షరతు (condition) కూడా ఉండవచ్చు.
 

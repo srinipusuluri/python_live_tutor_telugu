@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 05 డేటా స్ట్రక్చర్లు | పాఠం 19: టపుల్ (Tuple)
+"""Python Zero-to-Practice (తెలుగు) | 05 · డేటా స్ట్రక్చర్లు | పాఠం 19: టపుల్ (Tuple)
 
 Tuple అంటే క్రమంగా (ordered) ఉండే, మార్చలేని (immutable) collection.
 

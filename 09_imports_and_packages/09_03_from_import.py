@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 09 ఇంపోర్ట్స్ & ప్యాకేజీలు | పాఠం 42: from … import స్టేట్‌మెంట్
+"""Python Zero-to-Practice (తెలుగు) | 09 · ఇంపోర్ట్స్ & ప్యాకేజీలు | పాఠం 42: from … import స్టేట్‌మెంట్
 
 from module import name అని రాస్తే, ఎంచుకున్న function, class లేదా value ప్రస్తుత namespace (ఇప్పుడు వాడుకోగలిగే పేర్లు) లోకి వస్తుంది. తర్వాత దాన్ని module పేరు ముందు పెట్టకుండానే వాడవచ్చు.
 

@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 06 స్ట్రింగ్స్ & కలెక్షన్లు | పాఠం 24: స్ట్రింగ్ స్లైసింగ్ (String slicing)
+"""Python Zero-to-Practice (తెలుగు) | 06 · స్ట్రింగ్స్ & కలెక్షన్లు | పాఠం 24: స్ట్రింగ్ స్లైసింగ్ (String slicing)
 
 Slicing ఒక sequence నుంచి ఒక భాగాన్ని [start:stop:step] తో బయటకు తీస్తుంది.
 • start దగ్గర ఉన్న అక్షరం result లో ఉంటుంది.

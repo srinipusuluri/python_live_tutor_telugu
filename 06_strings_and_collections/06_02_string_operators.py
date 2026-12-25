@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 06 స్ట్రింగ్స్ & కలెక్షన్లు | పాఠం 23: స్ట్రింగ్ ఆపరేటర్లు (String operators)
+"""Python Zero-to-Practice (తెలుగు) | 06 · స్ట్రింగ్స్ & కలెక్షన్లు | పాఠం 23: స్ట్రింగ్ ఆపరేటర్లు (String operators)
 
 Operators strings తో కూడా పనిచేస్తాయి.
 • + strings ను ఒకదాని తర్వాత ఒకటి కలుపుతుంది (concatenation).

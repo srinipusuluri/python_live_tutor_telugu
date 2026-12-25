@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 10 Python లైబ్రరీలు | పాఠం 49: Matplotlib లైబ్రరీ
+"""Python Zero-to-Practice (తెలుగు) | 10 · Python లైబ్రరీలు | పాఠం 49: Matplotlib లైబ్రరీ
 
 Matplotlib charts, visualizations (బొమ్మల రూపంలో data) తయారుచేస్తుంది. దీనిలో ఎక్కువగా వాడే plotting interface పేరు pyplot. ఈ ఉదాహరణ ఎక్కువగా వాడే పది functions చూపిస్తుంది, charts output కింద కనిపిస్తాయి.
 

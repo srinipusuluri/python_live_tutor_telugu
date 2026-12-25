@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 03 లూప్స్ & నియంత్రణ | పాఠం 12: continue స్టేట్‌మెంట్
+"""Python Zero-to-Practice (తెలుగు) | 03 · లూప్స్ & నియంత్రణ | పాఠం 12: continue స్టేట్‌మెంట్
 
 continue, ప్రస్తుత iteration లో మిగిలిన statements ను skip చేసి, loop యొక్క తర్వాతి iteration కి వెళ్తుంది.
 

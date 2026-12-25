@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 09 ఇంపోర్ట్స్ & ప్యాకేజీలు | పాఠం 43: సబ్‌మాడ్యూల్స్ (Import submodules)
+"""Python Zero-to-Practice (తెలుగు) | 09 · ఇంపోర్ట్స్ & ప్యాకేజీలు | పాఠం 43: సబ్‌మాడ్యూల్స్ (Import submodules)
 
 Packages సంబంధం ఉన్న modules ను folders లోపల folders (directory hierarchy) రూపంలో ఒక క్రమంలో ఉంచుతాయి. మీరు ఒక submodule ను import చేయవచ్చు, ఉదాహరణకు from pathlib import Path లేదా import xml.etree.ElementTree.
 

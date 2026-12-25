@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 07 ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 27: క్లాస్ (Class)
+"""Python Zero-to-Practice (తెలుగు) | 07 · ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 27: క్లాస్ (Class)
 
 Class అంటే objects తయారుచేయడానికి వాడే blueprint (నమూనా). ఇది data (attributes), behavior (methods) ను ఒకే design లో కలుపుతుంది, ఆ design ను మళ్ళీ మళ్ళీ వాడుకోవచ్చు. class keyword తో class ను define చేస్తాం.
 

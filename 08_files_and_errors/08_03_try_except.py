@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 08 ఫైల్స్ & ఎర్రర్లు | పాఠం 38: try / except తో error handling
+"""Python Zero-to-Practice (తెలుగు) | 08 · ఫైల్స్ & ఎర్రర్లు | పాఠం 38: try / except తో error handling
 
 try block లో exception (error) రావచ్చు అనిపించే కోడ్ ఉంటుంది. ఆ error కు సరిపోయే except దాన్ని handle చేస్తుంది. దాంతో program అనుకోకుండా ఆగిపోకుండా, ఆ పరిస్థితికి తగ్గట్టు స్పందించగలుగుతుంది.
 

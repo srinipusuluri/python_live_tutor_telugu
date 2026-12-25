@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 07 ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 34: క్లాస్ మెథడ్స్ (Class methods)
+"""Python Zero-to-Practice (తెలుగు) | 07 · ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 34: క్లాస్ మెథడ్స్ (Class methods)
 
 Class method తన మొదటి argument గా class నే పొందుతుంది. దానికి సంప్రదాయంగా cls అని పేరు పెడతారు. దీని పైన @classmethod decorator పెట్టాలి.
 

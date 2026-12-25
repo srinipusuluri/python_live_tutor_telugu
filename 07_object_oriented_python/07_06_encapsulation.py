@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 07 ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 32: ఎన్‌క్యాప్సులేషన్ (Encapsulation)
+"""Python Zero-to-Practice (తెలుగు) | 07 · ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 32: ఎన్‌క్యాప్సులేషన్ (Encapsulation)
 
 Encapsulation అంటే data ను, ఆ data మీద పనిచేసే methods ను ఒకచోట కలిపి ఉంచడం.
 

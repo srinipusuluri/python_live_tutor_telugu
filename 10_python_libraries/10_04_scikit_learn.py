@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 10 Python లైబ్రరీలు | పాఠం 50: Scikit-learn లైబ్రరీ
+"""Python Zero-to-Practice (తెలుగు) | 10 · Python లైబ్రరీలు | పాఠం 50: Scikit-learn లైబ్రరీ
 
 Scikit-learn లో classical machine learning కోసం tools ఉంటాయి: data ను సిద్ధం చేయడం (preprocessing), model ను train చేయడం, దాన్ని పరీక్షించడం (evaluation), అంచనా వేయడం (prediction). ఈ ఉదాహరణ ఎక్కువగా వాడే పది tools చూపిస్తుంది.
 

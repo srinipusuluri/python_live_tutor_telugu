@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 02 ఇన్‌పుట్ & నిర్ణయాలు | పాఠం 06: ఇన్‌పుట్ (Input)
+"""Python Zero-to-Practice (తెలుగు) | 02 · ఇన్‌పుట్ & నిర్ణయాలు | పాఠం 06: ఇన్‌పుట్ (Input)
 
 input() user type చేసిన text ను చదివి, దాన్ని string గా తిరిగి ఇస్తుంది (return చేస్తుంది).
 

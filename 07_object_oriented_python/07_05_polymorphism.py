@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 07 ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 31: పాలిమార్ఫిజం (Polymorphism)
+"""Python Zero-to-Practice (తెలుగు) | 07 · ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 31: పాలిమార్ఫిజం (Polymorphism)
 
 Polymorphism అంటే వేర్వేరు రకాల objects ఒకే method call కు తమ సొంత పద్ధతిలో స్పందించగలగడం. Python లో ఇది తరచుగా method overriding, duck typing ద్వారా జరుగుతుంది.
 

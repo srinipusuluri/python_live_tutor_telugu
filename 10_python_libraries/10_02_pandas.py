@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 10 Python లైబ్రరీలు | పాఠం 48: Pandas లైబ్రరీ
+"""Python Zero-to-Practice (తెలుగు) | 10 · Python లైబ్రరీలు | పాఠం 48: Pandas లైబ్రరీ
 
 పట్టిక (table) రూపంలో ఉన్న data తో పని చేయడానికి Pandas వాడతారు. DataFrame అంటే labels ఉన్న రెండు dimensions పట్టిక (rows, columns); Series అంటే labels ఉన్న ఒక dimension వరుస. ఈ ఉదాహరణ ఎక్కువగా వాడే పది tools చూపిస్తుంది.
 

@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 10 Python లైబ్రరీలు | పాఠం 52: PyTorch ఫ్రేమ్‌వర్క్
+"""Python Zero-to-Practice (తెలుగు) | 10 · Python లైబ్రరీలు | పాఠం 52: PyTorch ఫ్రేమ్‌వర్క్
 
 PyTorch ఒక machine-learning framework. దీనిలో tensor operations, automatic differentiation (gradients ను తనంతట తానే లెక్కించడం) ఉంటాయి. ఈ ఉదాహరణ ఎక్కువగా వాడే పది APIs చూపిస్తుంది, ఇది Google Colab లో run అవుతుంది.
 

@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 03 లూప్స్ & నియంత్రణ | పాఠం 10: while లూప్
+"""Python Zero-to-Practice (తెలుగు) | 03 · లూప్స్ & నియంత్రణ | పాఠం 10: while లూప్
 
 while loop దాని condition True గా ఉన్నంత కాలం repeat అవుతూనే ఉంటుంది.
 

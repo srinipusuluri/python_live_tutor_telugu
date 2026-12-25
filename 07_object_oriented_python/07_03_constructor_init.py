@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 07 ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 29: కన్‌స్ట్రక్టర్: __init__
+"""Python Zero-to-Practice (తెలుగు) | 07 · ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 29: కన్‌స్ట్రక్టర్: __init__
 
 __init__ అనేది initializer method. Python ఒక కొత్త instance ను తయారుచేసిన తర్వాత దీన్ని పిలుస్తుంది (call చేస్తుంది). సాధారణంగా ఇది object attributes కు మొదటి విలువలు (starting values) ఇస్తుంది. దీని మొదటి parameter కు సంప్రదాయంగా self అని పేరు పెడతారు.
 

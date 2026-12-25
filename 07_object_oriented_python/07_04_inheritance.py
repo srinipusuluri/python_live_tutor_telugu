@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 07 ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 30: వారసత్వం (Inheritance)
+"""Python Zero-to-Practice (తెలుగు) | 07 · ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 30: వారసత్వం (Inheritance)
 
 Inheritance (వారసత్వం) వల్ల ఒక child class, parent class ను మళ్ళీ వాడుకోవచ్చు, ఇంకా విస్తరించవచ్చు. Child class:
 • వారసత్వంగా వచ్చిన attributes, methods ను వాడవచ్చు,

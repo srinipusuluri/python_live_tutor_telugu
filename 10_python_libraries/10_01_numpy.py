@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 10 Python లైబ్రరీలు | పాఠం 47: NumPy లైబ్రరీ
+"""Python Zero-to-Practice (తెలుగు) | 10 · Python లైబ్రరీలు | పాఠం 47: NumPy లైబ్రరీ
 
 NumPy సంఖ్యలతో చేసే లెక్కల (numerical computing) కోసం పునాది లాంటి library. దీని ndarray ఒకటి కంటే ఎక్కువ dimensions ఉన్న (multi-dimensional) arrays ను నిల్వ చేస్తుంది, వేగంగా జరిగే vectorized operations (మొత్తం array మీద ఒకేసారి పని) కు support ఇస్తుంది. ఈ ఉదాహరణ ఎక్కువగా వాడే పది functions చూపిస్తుంది.
 

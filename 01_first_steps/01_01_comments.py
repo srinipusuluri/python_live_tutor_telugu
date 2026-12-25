@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 01 మొదటి అడుగులు | పాఠం 01: వ్యాఖ్యలు (Comments)
+"""Python Zero-to-Practice (తెలుగు) | 01 · మొదటి అడుగులు | పాఠం 01: వ్యాఖ్యలు (Comments)
 
 Comments అంటే మనుషుల కోసం రాసే గమనికలు (notes). Program run అయ్యేటప్పుడు Python వాటిని పూర్తిగా పక్కన పెడుతుంది (ignore చేస్తుంది).
 

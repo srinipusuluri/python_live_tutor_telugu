@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 07 ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 33: అబ్‌స్ట్రాక్షన్ (Abstraction)
+"""Python Zero-to-Practice (తెలుగు) | 07 · ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 33: అబ్‌స్ట్రాక్షన్ (Abstraction)
 
 Abstraction ముఖ్యమైన operations ను మాత్రమే బయటకు చూపిస్తుంది. అవి లోపల ఎలా జరుగుతాయో (implementation details) దాచిపెడుతుంది. Abstract base classes ను define చేయడానికి Python లోని abc module, ABC మరియు abstractmethod ను ఇస్తుంది.
 

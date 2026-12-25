@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 03 లూప్స్ & నియంత్రణ | పాఠం 14: range() ఫంక్షన్
+"""Python Zero-to-Practice (తెలుగు) | 03 · లూప్స్ & నియంత్రణ | పాఠం 14: range() ఫంక్షన్
 
 range() పూర్ణ సంఖ్యల iterable sequence ను తయారుచేస్తుంది. దీన్ని ఎక్కువగా for తో కలిపి వాడతారు.
 

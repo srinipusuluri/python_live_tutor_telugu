@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 04 ఫంక్షన్లు | పాఠం 15: def ఫంక్షన్
+"""Python Zero-to-Practice (తెలుగు) | 04 · ఫంక్షన్లు | పాఠం 15: def ఫంక్షన్
 
 Function అంటే మళ్ళీ మళ్ళీ వాడుకోగల code block.
 

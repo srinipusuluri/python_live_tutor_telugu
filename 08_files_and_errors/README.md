@@ -1,7 +1,6 @@
-# 08 · ఫైల్స్ & ఎర్రర్లు (Files & errors)
+# 08 · ఫైల్స్ & ఎర్రర్లు (08 · Files & errors)
 
-[Python Zero-to-Practice తెలుగు](https://srinipusuluri.github.io/python_live_tutor_telugu/) లోని **08 · ఫైల్స్ & ఎర్రర్లు** భాగానికి run చేయగల source code ఇది.
-Tutor లోని ప్రతి పాఠం ఇక్కడ ఒక `.py` file.
+[Python Zero-to-Practice తెలుగు](https://srinipusuluri.github.io/python_live_tutor_telugu/) లోని **08 · ఫైల్స్ & ఎర్రర్లు** భాగానికి run చేయగల source code ఇది. Tutor లోని ప్రతి పాఠం ఇక్కడ ఒక `.py` file.
 
 | File | పాఠం | కావలసినవి |
 |---|---|---|
@@ -11,6 +10,7 @@ Tutor లోని ప్రతి పాఠం ఇక్కడ ఒక `.py` fil
 | `08_04_try_except_else_finally.py` | try / except / else / finally బ్లాక్‌లు | - |
 
 ప్రతి file పైభాగంలోని docstring లో పాఠం వివరణ, **ఆశించిన output** ఉంటాయి.
+
 అదనపు packages అవసరం లేదు, Python 3.8 లేదా కొత్త version చాలు.
 
 **Files:** ఈ పాఠాలు మీరు run చేసే folder లోనే చిన్న text files సృష్టిస్తాయి, చదువుతాయి.
@@ -39,7 +39,7 @@ Tutor లోని ప్రతి పాఠం ఇక్కడ ఒక `.py` fil
 ## 3. Google Colab లో run చేయండి
 
 1. <https://colab.research.google.com> లో **New notebook** నొక్కండి.
-2. GitHub లో ఒక పాఠం file తెరిచి, కోడ్ copy చేసి ఒక code cell లో paste చేయండి.
+2. GitHub లో ఒక పాఠం file తెరిచి, కోడ్ copy చేసి ఒక code cell లో paste చేయండి. Packages కావాలంటే ముందు `!pip install <package>` run చేయండి.
 3. `Shift+Enter` నొక్కండి. Output cell కింద కనిపిస్తుంది.
 
 ---

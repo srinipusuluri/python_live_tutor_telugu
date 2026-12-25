@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 06 స్ట్రింగ్స్ & కలెక్షన్లు | పాఠం 22: స్ట్రింగ్స్ (Strings)
+"""Python Zero-to-Practice (తెలుగు) | 06 · స్ట్రింగ్స్ & కలెక్షన్లు | పాఠం 22: స్ట్రింగ్స్ (Strings)
 
 String అంటే అక్షరాల (characters) వరుస (sequence). ఒకసారి తయారుచేశాక దాన్ని మార్చలేము, అందుకే దీన్ని immutable అంటారు. Single, double లేదా triple quotes తో string తయారుచేయవచ్చు.
 

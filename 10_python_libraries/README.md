@@ -1,20 +1,19 @@
-# 10 · Python లైబ్రరీలు (Python libraries)
+# 10 · Python లైబ్రరీలు (10 · Python libraries)
 
-[Python Zero-to-Practice తెలుగు](https://srinipusuluri.github.io/python_live_tutor_telugu/) లోని **10 · Python లైబ్రరీలు** భాగానికి run చేయగల source code ఇది.
-Tutor లోని ప్రతి పాఠం ఇక్కడ ఒక `.py` file.
+[Python Zero-to-Practice తెలుగు](https://srinipusuluri.github.io/python_live_tutor_telugu/) లోని **10 · Python లైబ్రరీలు** భాగానికి run చేయగల source code ఇది. Tutor లోని ప్రతి పాఠం ఇక్కడ ఒక `.py` file.
 
 | File | పాఠం | కావలసినవి |
 |---|---|---|
-| `10_01_numpy.py` | NumPy లైబ్రరీ | packages |
-| `10_02_pandas.py` | Pandas లైబ్రరీ | packages |
-| `10_03_matplotlib.py` | Matplotlib లైబ్రరీ | packages |
-| `10_04_scikit_learn.py` | Scikit-learn లైబ్రరీ | packages |
-| `10_05_tensorflow.py` | TensorFlow ఫ్రేమ్‌వర్క్ | packages |
-| `10_06_pytorch.py` | PyTorch ఫ్రేమ్‌వర్క్ | packages |
+| `10_01_numpy.py` | NumPy లైబ్రరీ | - |
+| `10_02_pandas.py` | Pandas లైబ్రరీ | - |
+| `10_03_matplotlib.py` | Matplotlib లైబ్రరీ | - |
+| `10_04_scikit_learn.py` | Scikit-learn లైబ్రరీ | - |
+| `10_05_tensorflow.py` | TensorFlow ఫ్రేమ్‌వర్క్ | - |
+| `10_06_pytorch.py` | PyTorch ఫ్రేమ్‌వర్క్ | - |
 
 ప్రతి file పైభాగంలోని docstring లో పాఠం వివరణ, **ఆశించిన output** ఉంటాయి.
 
-**కావలసిన packages:** `matplotlib`, `numpy`, `pandas`, `scikit-learn`, `tensorflow`, `torch` (`requirements.txt` లో ఉన్నాయి). ముందుగా ఈ folder లో `python -m pip install -r requirements.txt` run చేయండి. Google Colab లో ఇవన్నీ ముందే ఉంటాయి. TensorFlow, PyTorch పాఠాలు browser లో run కావు; వాటిని Colab లో లేదా మీ computer లో run చేయండి.
+**కావలసిన packages:** ఈ folder లో ముందుగా `python -m pip install -r requirements.txt` run చేయండి. Google Colab లో వీటిలో చాలావరకు ముందే ఉంటాయి.
 
 ---
 
@@ -40,7 +39,7 @@ Tutor లోని ప్రతి పాఠం ఇక్కడ ఒక `.py` fil
 ## 3. Google Colab లో run చేయండి
 
 1. <https://colab.research.google.com> లో **New notebook** నొక్కండి.
-2. GitHub లో ఒక పాఠం file తెరిచి, కోడ్ copy చేసి ఒక code cell లో paste చేయండి.
+2. GitHub లో ఒక పాఠం file తెరిచి, కోడ్ copy చేసి ఒక code cell లో paste చేయండి. Packages కావాలంటే ముందు `!pip install <package>` run చేయండి.
 3. `Shift+Enter` నొక్కండి. Output cell కింద కనిపిస్తుంది.
 
 ---

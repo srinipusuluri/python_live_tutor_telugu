@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 05 డేటా స్ట్రక్చర్లు | పాఠం 18: జాబితా (List)
+"""Python Zero-to-Practice (తెలుగు) | 05 · డేటా స్ట్రక్చర్లు | పాఠం 18: జాబితా (List)
 
 List అంటే క్రమంగా (ordered) ఉండే, మార్చగలిగే (mutable) collection. ఇందులో ఒకే విలువ చాలాసార్లు ఉండవచ్చు, వేర్వేరు data types కూడా ఉండవచ్చు.
 

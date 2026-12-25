@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 02 ఇన్‌పుట్ & నిర్ణయాలు | పాఠం 08: షరతులు (Conditional statements)
+"""Python Zero-to-Practice (తెలుగు) | 02 · ఇన్‌పుట్ & నిర్ణయాలు | పాఠం 08: షరతులు (Conditional statements)
 
 Conditional statements వల్ల program ఏ block ను run చేయాలో ఎంచుకోగలదు.
 

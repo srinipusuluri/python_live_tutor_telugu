@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 04 ఫంక్షన్లు | పాఠం 17: return విలువలు
+"""Python Zero-to-Practice (తెలుగు) | 04 · ఫంక్షన్లు | పాఠం 17: return విలువలు
 
 return ఒక result ను, function ను call చేసిన code కు తిరిగి పంపుతుంది.
 

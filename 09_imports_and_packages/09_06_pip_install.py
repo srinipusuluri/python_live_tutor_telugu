@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 09 ఇంపోర్ట్స్ & ప్యాకేజీలు | పాఠం 45: pip install తో packages
+"""Python Zero-to-Practice (తెలుగు) | 09 · ఇంపోర్ట్స్ & ప్యాకేజీలు | పాఠం 45: pip install తో packages
 
 pip అంటే Python యొక్క package installer. బయటి వాళ్ళు తయారుచేసిన (third-party) packages ను install చేయడానికి దీన్ని terminal లో లేదా notebook లో వాడతారు, సాధారణంగా python -m pip install package-name అని. Virtual environment ప్రతి project కు కావలసిన packages (dependencies) ను వేరుగా ఉంచడానికి సహాయపడుతుంది.
 

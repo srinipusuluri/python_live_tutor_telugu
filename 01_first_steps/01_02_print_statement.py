@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 01 మొదటి అడుగులు | పాఠం 02: print() స్టేట్‌మెంట్
+"""Python Zero-to-Practice (తెలుగు) | 01 · మొదటి అడుగులు | పాఠం 02: print() స్టేట్‌మెంట్
 
 print() సమాచారాన్ని output భాగంలో చూపిస్తుంది. Text, సంఖ్యలు, True/False, lists, variables, ఒకేసారి చాలా విలువలు, ఇలా అన్నింటినీ చూపించగలదు.
 

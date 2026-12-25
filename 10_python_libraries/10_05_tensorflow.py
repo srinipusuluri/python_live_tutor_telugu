@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 10 Python లైబ్రరీలు | పాఠం 51: TensorFlow ఫ్రేమ్‌వర్క్
+"""Python Zero-to-Practice (తెలుగు) | 10 · Python లైబ్రరీలు | పాఠం 51: TensorFlow ఫ్రేమ్‌వర్క్
 
 TensorFlow ఒక machine-learning framework. Neural networks తో సహా models ను తయారుచేసి train చేయడానికి దీన్ని వాడతారు. ఈ ఉదాహరణ ఎక్కువగా వాడే పది APIs చూపిస్తుంది, ఇది Google Colab లో run అవుతుంది.
 

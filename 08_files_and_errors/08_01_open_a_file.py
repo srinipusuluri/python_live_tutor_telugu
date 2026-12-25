@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 08 ఫైల్స్ & ఎర్రర్లు | పాఠం 36: ఫైల్ తెరవడం (Open a file)
+"""Python Zero-to-Practice (తెలుగు) | 08 · ఫైల్స్ & ఎర్రర్లు | పాఠం 36: ఫైల్ తెరవడం (Open a file)
 
 open() ఒక file object ను తయారుచేస్తుంది. దానితో file ను చదవవచ్చు (read) లేదా file లో రాయవచ్చు (write).
 

@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 07 ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 35: ఆబ్జెక్ట్ మెథడ్స్ (Object methods)
+"""Python Zero-to-Practice (తెలుగు) | 07 · ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 35: ఆబ్జెక్ట్ మెథడ్స్ (Object methods)
 
 Instance method ను class లోపల define చేస్తాం. అది ప్రస్తుత instance ను self గా పొందుతుంది. ఆ object attributes ను చదవగలదు, update చేయగలదు. ఎక్కువగా వాడే method రకం ఇదే.
 

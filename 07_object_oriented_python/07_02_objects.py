@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 07 ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 28: ఆబ్జెక్ట్స్ (Objects)
+"""Python Zero-to-Practice (తెలుగు) | 07 · ఆబ్జెక్ట్-ఓరియెంటెడ్ Python (OOP) | పాఠం 28: ఆబ్జెక్ట్స్ (Objects)
 
 Object అంటే ఒక class యొక్క instance (ఆ class నుంచి తయారైన ఒకటి). ప్రతి object తన సొంత attribute విలువలను దాచుకోగలదు, తన class లో define చేసిన methods ను వాడగలదు.
 

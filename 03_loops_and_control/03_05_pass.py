@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 03 లూప్స్ & నియంత్రణ | పాఠం 13: pass స్టేట్‌మెంట్
+"""Python Zero-to-Practice (తెలుగు) | 03 · లూప్స్ & నియంత్రణ | పాఠం 13: pass స్టేట్‌మెంట్
 
 pass ఒక placeholder statement (ఖాళీ స్థానాన్ని నింపే statement). Run అయినప్పుడు ఇది ఏమీ చేయదు.
 

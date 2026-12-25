@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 01 మొదటి అడుగులు | పాఠం 05: ఆపరేటర్లు (Operators)
+"""Python Zero-to-Practice (తెలుగు) | 01 · మొదటి అడుగులు | పాఠం 05: ఆపరేటర్లు (Operators)
 
 Operators విలువల మీద పనులు చేస్తాయి.
 • Arithmetic operators లెక్కలు చేస్తాయి (+ - * / %).

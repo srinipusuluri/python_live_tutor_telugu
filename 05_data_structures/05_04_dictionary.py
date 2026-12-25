@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 05 డేటా స్ట్రక్చర్లు | పాఠం 21: డిక్షనరీ (Dictionary)
+"""Python Zero-to-Practice (తెలుగు) | 05 · డేటా స్ట్రక్చర్లు | పాఠం 21: డిక్షనరీ (Dictionary)
 
 Dictionary, key-value జతలను దాచుకుంటుంది. Keys ప్రత్యేకంగా (unique) ఉంటాయి, వాటితో values ను వెతుకుతాం.
 

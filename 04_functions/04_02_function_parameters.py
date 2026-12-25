@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 04 ఫంక్షన్లు | పాఠం 16: ఫంక్షన్ పారామీటర్లు (Function parameters)
+"""Python Zero-to-Practice (తెలుగు) | 04 · ఫంక్షన్లు | పాఠం 16: ఫంక్షన్ పారామీటర్లు (Function parameters)
 
 Parameters అంటే function definition లో రాసే పేర్లు. Arguments అంటే function ను call చేసేటప్పుడు ఇచ్చే అసలు విలువలు.
 

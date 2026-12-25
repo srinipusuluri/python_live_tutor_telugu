@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 08 ఫైల్స్ & ఎర్రర్లు | పాఠం 37: ఫైల్ మోడ్స్ (File modes)
+"""Python Zero-to-Practice (తెలుగు) | 08 · ఫైల్స్ & ఎర్రర్లు | పాఠం 37: ఫైల్ మోడ్స్ (File modes)
 
 File ను open చేసినప్పుడు ఏం జరగాలో mode నిర్ణయిస్తుంది. సాధారణ modes:
 • r: file ను చదువుతుంది.

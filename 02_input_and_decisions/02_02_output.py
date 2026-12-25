@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 02 ఇన్‌పుట్ & నిర్ణయాలు | పాఠం 07: అవుట్‌పుట్ (Output)
+"""Python Zero-to-Practice (తెలుగు) | 02 · ఇన్‌పుట్ & నిర్ణయాలు | పాఠం 07: అవుట్‌పుట్ (Output)
 
 Output అంటే program మనకు తిరిగి ఇచ్చే సమాచారం. print() అన్నిటికంటే సులభమైన output సాధనం.
 

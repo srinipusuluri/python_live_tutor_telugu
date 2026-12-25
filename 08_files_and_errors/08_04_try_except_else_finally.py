@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 08 ఫైల్స్ & ఎర్రర్లు | పాఠం 39: try / except / else / finally బ్లాక్‌లు
+"""Python Zero-to-Practice (తెలుగు) | 08 · ఫైల్స్ & ఎర్రర్లు | పాఠం 39: try / except / else / finally బ్లాక్‌లు
 
 try block ఏ exception లేకుండా పూర్తయినప్పుడు మాత్రమే else run అవుతుంది. Exception వచ్చినా రాకపోయినా finally మాత్రం ఎప్పుడూ run అవుతుంది, కాబట్టి cleanup పనులకు (చివర్లో తప్పకుండా చేయాల్సిన పనులు) ఇది బాగా ఉపయోగపడుతుంది.
 

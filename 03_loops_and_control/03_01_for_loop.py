@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 03 లూప్స్ & నియంత్రణ | పాఠం 09: for లూప్
+"""Python Zero-to-Practice (తెలుగు) | 03 · లూప్స్ & నియంత్రణ | పాఠం 09: for లూప్
 
 for loop ఒక sequence (list, string లేదా range లాంటిది) లోని ప్రతి item కీ ఒక block ను repeat చేస్తుంది.
 

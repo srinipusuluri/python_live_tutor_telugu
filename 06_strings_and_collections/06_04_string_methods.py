@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 06 స్ట్రింగ్స్ & కలెక్షన్లు | పాఠం 25: స్ట్రింగ్ మెథడ్స్ (String methods)
+"""Python Zero-to-Practice (తెలుగు) | 06 · స్ట్రింగ్స్ & కలెక్షన్లు | పాఠం 25: స్ట్రింగ్ మెథడ్స్ (String methods)
 
 String methods text మీద తరచుగా చేసే పనులను చేస్తాయి. ఈ ఉదాహరణలో మీరు తరచూ వాడే పది methods ఉన్నాయి:
 • strip, upper, lower, title, replace

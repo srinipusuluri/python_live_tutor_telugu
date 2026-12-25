@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice (తెలుగు) | 09 ఇంపోర్ట్స్ & ప్యాకేజీలు | పాఠం 40: import స్టేట్‌మెంట్
+"""Python Zero-to-Practice (తెలుగు) | 09 · ఇంపోర్ట్స్ & ప్యాకేజీలు | పాఠం 40: import స్టేట్‌మెంట్
 
 import ఒక module ను load చేస్తుంది, దాంతో దానిలోని functions, classes, values ను మీరు వాడుకోవచ్చు. Module అంటే సాధారణంగా ఒక Python file. ఒక member ను వాడేటప్పుడు దాని ముందు module పేరు రాయండి, ఉదాహరణకు math.sqrt().
 
